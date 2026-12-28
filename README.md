@@ -1,7 +1,7 @@
 # Larashift
 
 <p align="center">
-  <img src="assets/larashift.jpeg" alt="Larashift Logo" width="180">
+  <img src="assets/larashift.jpeg" alt="Larashift Logo" width="580">
 </p>
 
 <p align="center">
