@@ -1,7 +1,4 @@
 # Larashift
-Intelligent, contract-driven Laravel migration engine for Rust and Go.
-
-# Larashift
 
 <p align="center">
   <img src="assets/logo.png" alt="Larashift Logo" width="180">
